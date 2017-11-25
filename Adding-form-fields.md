@@ -19,7 +19,7 @@ $form->add_field("first_name", "text", "First Name", array(
 
 HandyMail currently supports the following form field types: **text, email, date, select, textarea, radio, checkbox, password**
 
-### Optional Field Parameters
+#### Optional Field Parameters
 
 The following optional field parameters are parsed by handymail when supplied within ```$params```:
 
