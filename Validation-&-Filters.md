@@ -3,9 +3,7 @@
 With HandyMail you can assign validation rules and filters to all your form elements.
 These rules and filters are then applied to form submissions whenever the ```run_validation()``` method is called.
 
-***
-
-### Assigning validation rules
+## Assigning validation rules
 
 The ```set_rules()``` method assigns validation rules to predefined form fields. All rules are entered within a single string per field and are delimited with "|".
 
@@ -27,10 +25,7 @@ The following validation rules are currently available:
 * **matches{y}** - Field input must match that of field with field id y.
 * **forbidden{x,y,z}** - Field input must not contain the words ```x```, ```y```, ```z``` et cetera. Words must be comma separated and can contain any alphanumeric characters and spaces along with ```-_:<>```.
 
-
-***
-
-### Assigning filters
+## Assigning filters
 
 The ```set_filters()``` method assigns filters to predefined form fields. Similarly to ```set_rules()``` all filters are entered in a single string and are delimited with "|".
 
@@ -57,10 +52,7 @@ The ```xss_rescue()``` method can be called to automatically apply the following
 
 * ```"trim|strip_html|escape_html"```
 
-***
-
-
-### Form submissions: run_validation() & encode_response()
+## Form submissions: run_validation() & encode_response()
 
 Once validation rules and filters have been assigned to their corresponding fields, they can then be applied to form submissions with the ```run_validation()``` method.
 
