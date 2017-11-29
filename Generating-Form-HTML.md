@@ -1,6 +1,6 @@
 Once fields and validation rules have been assigned, you may generate the HTML for the form using the ```generate()``` method. ```generate()``` must be followed by ```get_scripts()``` which outputs the necessary javascript needed to run the form.
 
-```php
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
