@@ -24,4 +24,4 @@ Once fields and validation rules have been assigned, you may generate the HTML f
 
 Supplying a boolean true argument to either ```generate()``` or ```get_scripts()``` will print the raw HTML and javascript code instead. You can take this and customise as desired.
 
-**Protip:** do not delete or add any fields - ```run_validation()``` will prevent form submissions if fields are not explicitly defined with ```add_field()```. This is an intentional security measure.
+**Protip:** do not delete or add any fields - ```run_validation()``` will prevent form submissions if fields are not explicitly defined with ```add_field()```. This is an intended security measure.
